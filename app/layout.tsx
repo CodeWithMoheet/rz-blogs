@@ -3,6 +3,8 @@ import localFont from "next/font/local";
 import "./globals.css";
 import "easymde/dist/easymde.min.css";
 import { Toaster } from "@/components/ui/toaster";
+import CustomChatBot from "@/components/CustomChatBot"
+import { SessionProvider } from "next-auth/react";
 
 const workSans = localFont({
   src: [
@@ -32,9 +34,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={workSans.variable}>
-      <body>
-        {children}
-        <Toaster /> 
+      <body suppressHydrationWarning>
+        <SessionProvider>
+          {children}
+          <CustomChatBot />
+        </SessionProvider>
+        <Toaster />
       </body>
     </html>
   );

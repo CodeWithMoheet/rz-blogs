@@ -14,7 +14,19 @@ images:{
     {
       protocol: 'https',
       hostname: '*',
-    }
+    },
+      {
+    protocol: 'http',
+    hostname: 'images.unsplash.com',
+  },
+  {
+    protocol: 'https',
+    hostname: 'ui-avatars.com',
+  },
+  {
+    protocol: 'https',
+    hostname: 'avatars.githubusercontent.com',
+  },
   ]
 },
  experimental: {

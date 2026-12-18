@@ -18,6 +18,9 @@
     "next": "^15.3.0-canary.5"
   },
   "dependencies": {
+    "@botpress/webchat": "^3.0.0",
+    "@chatscope/chat-ui-kit-react": "^2.1.1",
+    "@n8n/chat": "^0.27.1",
     "@radix-ui/react-avatar": "^1.1.1",
     "@radix-ui/react-icons": "^1.3.0",
     "@radix-ui/react-slot": "^1.1.0",
