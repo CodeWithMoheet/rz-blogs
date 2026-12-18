@@ -29,9 +29,10 @@ images:{
   },
   ]
 },
- experimental: {
-   ppr: 'incremental',
- },
+ // PPR disabled: it needs a canary build of Next.js, but the installed version is stable (15.5.31).
+ // experimental: {
+ //   ppr: 'incremental',
+ // },
  devIndicators: {
   position: "bottom-left", 
 },

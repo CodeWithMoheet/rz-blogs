@@ -3,7 +3,8 @@ import localFont from "next/font/local";
 import "./globals.css";
 import "easymde/dist/easymde.min.css";
 import { Toaster } from "@/components/ui/toaster";
-import CustomChatBot from "@/components/CustomChatBot"
+// Chatbot disabled: the n8n backend it connects to has been deleted.
+// import CustomChatBot from "@/components/CustomChatBot"
 import { SessionProvider } from "next-auth/react";
 
 const workSans = localFont({
@@ -37,7 +38,7 @@ export default function RootLayout({
       <body suppressHydrationWarning>
         <SessionProvider>
           {children}
-          <CustomChatBot />
+          {/* <CustomChatBot /> */}
         </SessionProvider>
         <Toaster />
       </body>
