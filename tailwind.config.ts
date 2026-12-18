@@ -19,6 +19,9 @@ const config: Config = {
           DEFAULT: "#16B8A6",
         },
         secondary: "#FFFFFF",
+        paper: "#EEF3F1",
+        ink: "#0C2A27",
+        amber: "#FFC247",
         black: {
           "100": "#333333",
           "200": "#141413",
@@ -32,6 +35,7 @@ const config: Config = {
       },
       fontFamily: {
         "work-sans": ["var(--font-work-sans)"],
+        display: ['"Bricolage Grotesque"', "var(--font-work-sans)", "sans-serif"],
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -42,6 +46,7 @@ const config: Config = {
         100: "2px 2px 0px 0px rgb(0, 0, 0)",
         200: "2px 2px 0px 2px rgb(0, 0, 0)",
         300: "2px 2px 0px 2px rgb(22, 184, 166, 0.9)",
+        400: "4px 4px 0px 0px #0C2A27",
       },
       keyframes: {
         float: {

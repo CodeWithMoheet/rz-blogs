@@ -8,18 +8,22 @@ const Navbar = async () => {
   const session = await auth();
 
   return (
-    <header className="px-5 py-3 bg-white shadow-sm font-work-sans">
-      <nav className="flex justify-between items-center">
+    <header className="sticky top-0 z-40 px-5 py-3 bg-white/90 backdrop-blur border-b border-ink/10 font-work-sans">
+      <nav className="max-w-7xl mx-auto flex justify-between items-center">
         <Link href="/">
-          <Image src="/logo.png" alt="logo" width={144} height={20} />
+          <Image src="/logo.png" alt="RZ Blogs home" width={144} height={20} />
         </Link>
 
-        <div className="flex items-center gap-5 text-black">
+        <div className="flex items-center gap-4 text-ink">
           {session && session?.user ? (
             <>
-              <Link href="/startup/create">
-                <span className="max-sm:hidden">Create</span>
-                <BadgePlus className="size-6 sm:hidden" />
+              <Link
+                href="/startup/create"
+                aria-label="Post a pitch"
+                className="inline-flex items-center gap-2 rounded-xl bg-primary px-4 py-2 text-sm font-semibold text-ink border-2 border-ink transition-all hover:-translate-y-0.5 hover:shadow-400"
+              >
+                <BadgePlus className="size-5" aria-hidden="true" />
+                <span className="max-sm:hidden">Post a pitch</span>
               </Link>
 
               <form
@@ -29,9 +33,13 @@ const Navbar = async () => {
                   await signOut({ redirectTo: "/" });
                 }}
               >
-                <button type="submit">
-                  <span className="max-sm:hidden">Logout</span>
-                  <LogOut className="size-6 sm:hidden text-red-500" />
+                <button
+                  type="submit"
+                  aria-label="Log out"
+                  className="inline-flex items-center gap-2 text-sm font-medium text-ink/75 hover:text-ink"
+                >
+                  <span className="max-sm:hidden">Log out</span>
+                  <LogOut className="size-5 sm:hidden" aria-hidden="true" />
                 </button>
               </form>
 
@@ -53,7 +61,12 @@ const Navbar = async () => {
                 await signIn("github");
               }}
             >
-              <button type="submit">Login</button>
+              <button
+                type="submit"
+                className="rounded-xl bg-ink px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-primary hover:text-ink"
+              >
+                Log in<span className="max-sm:hidden"> with GitHub</span>
+              </button>
             </form>
           )}
         </div>
